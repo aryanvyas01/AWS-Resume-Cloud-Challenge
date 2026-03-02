@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aryan Vyas - Cloud Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./resume.css">
+</head>
+<body>
+    <!-- Visitor Counter -->
+    <div class="visitor-counter" data-testid="visitor-counter">
+        <i class="fas fa-eye"></i>
+        <span id="visitorCount" data-testid="visitor-count">0</span> visitors
+    </div>
+
+    <!-- Header/Hero Section -->
+    <header class="hero" id="home" data-testid="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="name" data-testid="name-heading">Aryan Vyas</h1>
+                <p class="title" data-testid="job-title">Cloud Engineer</p>
+                <p class="tagline" data-testid="tagline">Building scalable cloud solutions for the future</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary" data-testid="contact-btn">
+                        <i class="fas fa-envelope"></i> Get In Touch
+                    </a>
+                    <a href="#experience" class="btn btn-secondary" data-testid="view-work-btn">
+                        <i class="fas fa-briefcase"></i> View My Work
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav" data-testid="navigation">
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="#about" data-testid="nav-about">About</a></li>
+                <li><a href="#experience" data-testid="nav-experience">Experience</a></li>
+                <li><a href="#education" data-testid="nav-education">Education</a></li>
+                <li><a href="#certifications" data-testid="nav-certifications">Certifications</a></li>
+                <li><a href="#skills" data-testid="nav-skills">Skills</a></li>
+                <li><a href="#contact" data-testid="nav-contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section class="section" id="about" data-testid="about-section">
+        <div class="container">
+            <h2 class="section-title" data-testid="about-title">
+                <i class="fas fa-user"></i> About Me
+            </h2>
+            <div class="about-content">
+                <p class="about-text" data-testid="about-description">
+                    Passionate Cloud Engineer with expertise in designing, implementing, and managing scalable cloud infrastructure. 
+                    Experienced in AWS, Azure, and GCP environments with a strong focus on automation, security, and cost optimization. 
+                    Committed to leveraging cloud technologies to drive business innovation and operational excellence.
+                </p>
+                <p class="about-text">
+                    I thrive in collaborative environments and enjoy solving complex technical challenges. My approach combines 
+                    deep technical knowledge with strong communication skills to deliver solutions that meet both technical and 
+                    business requirements.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience" data-testid="experience-section">
+        <div class="container">
+            <h2 class="section-title" data-testid="experience-title">
+                <i class="fas fa-briefcase"></i> Experience
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item" data-testid="experience-item-1">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Senior Cloud Engineer</h3>
+                        <p class="timeline-company">Tech Solutions Inc.</p>
+                        <p class="timeline-period">Jan 2022 - Present</p>
+                        <ul class="timeline-description">
+                            <li>Led migration of legacy applications to AWS cloud infrastructure, reducing operational costs by 40%</li>
+                            <li>Designed and implemented CI/CD pipelines using Jenkins and GitLab CI for automated deployments</li>
+                            <li>Managed Kubernetes clusters and containerized applications using Docker</li>
+                            <li>Implemented infrastructure as code using Terraform and CloudFormation</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-testid="experience-item-2">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Cloud Engineer</h3>
+                        <p class="timeline-company">Digital Innovations Ltd.</p>
+                        <p class="timeline-period">Jun 2020 - Dec 2021</p>
+                        <ul class="timeline-description">
+                            <li>Managed multi-cloud environments across AWS and Azure platforms</li>
+                            <li>Automated infrastructure provisioning and configuration management using Ansible</li>
+                            <li>Implemented monitoring and logging solutions using CloudWatch and ELK stack</li>
+                            <li>Collaborated with development teams to optimize application performance</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item" data-testid="experience-item-3">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Junior Cloud Engineer</h3>
+                        <p class="timeline-company">CloudFirst Solutions</p>
+                        <p class="timeline-period">Aug 2018 - May 2020</p>
+                        <ul class="timeline-description">
+                            <li>Assisted in cloud infrastructure setup and maintenance</li>
+                            <li>Developed automation scripts for routine tasks using Python and Bash</li>
+                            <li>Provided technical support for cloud-based applications</li>
+                            <li>Participated in on-call rotation for production support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education" data-testid="education-section">
+        <div class="container">
+            <h2 class="section-title" data-testid="education-title">
+                <i class="fas fa-graduation-cap"></i> Education
+            </h2>
+            <div class="education-grid">
+                <div class="card" data-testid="education-card-1">
+                    <div class="card-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3 class="card-title">Bachelor of Technology in Computer Science</h3>
+                    <p class="card-institution">University of Technology</p>
+                    <p class="card-period">2014 - 2018</p>
+                    <p class="card-description">GPA: 3.8/4.0 | Focus: Cloud Computing, Distributed Systems, and Network Security</p>
+                </div>
+                <div class="card" data-testid="education-card-2">
+                    <div class="card-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="card-title">Professional Certification Program</h3>
+                    <p class="card-institution">Cloud Computing Institute</p>
+                    <p class="card-period">2019</p>
+                    <p class="card-description">Advanced training in cloud architecture, DevOps practices, and container orchestration</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section section-alt" id="certifications" data-testid="certifications-section">
+        <div class="container">
+            <h2 class="section-title" data-testid="certifications-title">
+                <i class="fas fa-award"></i> Certifications & Publications
+            </h2>
+            <div class="certifications-grid">
+                <div class="cert-card" data-testid="cert-card-1">
+                    <div class="cert-icon aws">
+                        <i class="fab fa-aws"></i>
+                    </div>
+                    <h3 class="cert-title">AWS Certified Solutions Architect - Professional</h3>
+                    <p class="cert-issuer">Amazon Web Services</p>
+                    <p class="cert-date">Issued: 2023 | Valid until: 2026</p>
+                </div>
+                <div class="cert-card" data-testid="cert-card-2">
+                    <div class="cert-icon azure">
+                        <i class="fab fa-microsoft"></i>
+                    </div>
+                    <h3 class="cert-title">Microsoft Azure Administrator Associate</h3>
+                    <p class="cert-issuer">Microsoft</p>
+                    <p class="cert-date">Issued: 2022 | Valid until: 2025</p>
+                </div>
+                <div class="cert-card" data-testid="cert-card-3">
+                    <div class="cert-icon k8s">
+                        <i class="fas fa-dharmachakra"></i>
+                    </div>
+                    <h3 class="cert-title">Certified Kubernetes Administrator (CKA)</h3>
+                    <p class="cert-issuer">Cloud Native Computing Foundation</p>
+                    <p class="cert-date">Issued: 2023 | Valid until: 2026</p>
+                </div>
+                <div class="cert-card" data-testid="cert-card-4">
+                    <div class="cert-icon gcp">
+                        <i class="fab fa-google"></i>
+                    </div>
+                    <h3 class="cert-title">Google Cloud Professional Cloud Architect</h3>
+                    <p class="cert-issuer">Google Cloud</p>
+                    <p class="cert-date">Issued: 2023 | Valid until: 2025</p>
+                </div>
+            </div>
+            <div class="publications">
+                <h3 class="subsection-title" data-testid="publications-title">Publications</h3>
+                <div class="publication-item" data-testid="publication-1">
+                    <i class="fas fa-file-alt"></i>
+                    <div>
+                        <h4>"Optimizing Cloud Infrastructure for Cost and Performance"</h4>
+                        <p>Published in Cloud Computing Journal, 2023</p>
+                    </div>
+                </div>
+                <div class="publication-item" data-testid="publication-2">
+                    <i class="fas fa-file-alt"></i>
+                    <div>
+                        <h4>"Best Practices for Kubernetes Security in Production"</h4>
+                        <p>Tech Conference Proceedings, 2022</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills" data-testid="skills-section">
+        <div class="container">
+            <h2 class="section-title" data-testid="skills-title">
+                <i class="fas fa-code"></i> Skills
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-testid="skill-category-cloud">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-cloud"></i> Cloud Platforms
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-testid="skill-aws">AWS</span>
+                        <span class="skill-tag" data-testid="skill-azure">Azure</span>
+                        <span class="skill-tag" data-testid="skill-gcp">Google Cloud Platform</span>
+                        <span class="skill-tag">DigitalOcean</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-testid="skill-category-devops">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-cogs"></i> DevOps & Tools
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Kubernetes</span>
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">GitLab CI/CD</span>
+                        <span class="skill-tag">Terraform</span>
+                        <span class="skill-tag">Ansible</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-testid="skill-category-programming">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-laptop-code"></i> Programming & Scripting
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Bash</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Go</span>
+                        <span class="skill-tag">YAML</span>
+                    </div>
+                </div>
+                <div class="skill-category" data-testid="skill-category-monitoring">
+                    <h3 class="skill-category-title">
+                        <i class="fas fa-chart-line"></i> Monitoring & Security
+                    </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">CloudWatch</span>
+                        <span class="skill-tag">Prometheus</span>
+                        <span class="skill-tag">Grafana</span>
+                        <span class="skill-tag">ELK Stack</span>
+                        <span class="skill-tag">IAM</span>
+                        <span class="skill-tag">VPC</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact" data-testid="contact-section">
+        <div class="container">
+            <h2 class="section-title" data-testid="contact-title">
+                <i class="fas fa-paper-plane"></i> Get In Touch
+            </h2>
+            <p class="contact-intro" data-testid="contact-intro">
+                I'm currently open to new opportunities and would love to hear from you. Feel free to reach out through any of the channels below.
+            </p>
+            <div class="contact-links">
+                <a href="mailto:aryan.vyas@example.com" class="contact-link" data-testid="email-link">
+                    <div class="contact-icon email">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h4>Email</h4>
+                        <p>aryan.vyas@example.com</p>
+                    </div>
+                </a>
+                <a href="https://linkedin.com/in/aryanvyas" target="_blank" rel="noopener noreferrer" class="contact-link" data-testid="linkedin-link">
+                    <div class="contact-icon linkedin">
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h4>LinkedIn</h4>
+                        <p>linkedin.com/in/aryanvyas</p>
+                    </div>
+                </a>
+                <a href="https://github.com/aryanvyas" target="_blank" rel="noopener noreferrer" class="contact-link" data-testid="github-link">
+                    <div class="contact-icon github">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h4>GitHub</h4>
+                        <p>github.com/aryanvyas</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" data-testid="footer">
+        <div class="container">
+            <p>&copy; 2026 Aryan Vyas. All rights reserved.</p>
+            <p class="footer-note">Built with passion for cloud engineering</p>
+        </div>
+    </footer>
+    <script src="./resume.js"></script>
+</body>
+</html>
